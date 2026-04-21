@@ -227,8 +227,6 @@ Paste image below:
 
 ![bot.log screenshot](./bot.log.png)
 
-> If you do not want broken image icons before adding screenshots, create these
-> image files in the `logs/` folder with the same names used above.
 
 ---
 

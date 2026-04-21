@@ -1,0 +1,16 @@
+2026-02-09 17:51:49,719 - bot.client - INFO - Initializing Binance Futures client (testnet)
+2026-02-09 17:51:50,673 - bot.orders - INFO - Order request payload: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'price': None}
+2026-02-09 17:51:50,673 - bot.client - INFO - Placing futures order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-09 17:51:52,101 - bot.client - INFO - Order placed successfully: {}
+2026-02-09 17:51:52,101 - bot.orders - INFO - Order API response: {}
+2026-04-21 17:36:10,602 - bot.client - INFO - Initializing Binance Futures client (testnet)
+2026-04-21 17:37:16,034 - bot.client - INFO - Initializing Binance Futures client (testnet)
+2026-04-21 17:37:16,716 - bot.orders - INFO - Order request payload: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'price': None}
+2026-04-21 17:37:16,717 - bot.client - INFO - Placing futures order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'newOrderRespType': 'RESULT'}
+2026-04-21 17:37:18,021 - bot.client - INFO - Order placed successfully: {}
+2026-04-21 17:37:18,022 - bot.orders - INFO - Order API response: {}
+2026-04-21 17:37:18,720 - bot.client - INFO - Initializing Binance Futures client (testnet)
+2026-04-21 17:37:19,302 - bot.orders - INFO - Order request payload: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 55000.0}
+2026-04-21 17:37:19,302 - bot.client - INFO - Placing futures order: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'newOrderRespType': 'RESULT', 'price': 55000.0, 'timeInForce': 'GTC'}
+2026-04-21 17:37:20,247 - bot.client - INFO - Order placed successfully: {}
+2026-04-21 17:37:20,247 - bot.orders - INFO - Order API response: {}
